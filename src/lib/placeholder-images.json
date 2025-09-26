@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Elegant boutique storefront with soft lighting.",
+      "imageUrl": "https://images.unsplash.com/photo-1573612664822-d7d347da7b80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxib3V0aXF1ZSUyMGZhc2hpb258ZW58MHx8fHwxNzU4ODgxNjIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boutique fashion"
+    },
+    {
+      "id": "product-1",
+      "description": "Woman in a flowing rose-colored floral dress in a garden.",
+      "imageUrl": "https://images.unsplash.com/photo-1532675432006-329c6fed7045?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMGRyZXNzfGVufDB8fHx8MTc1ODgzMjE1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman dress"
+    },
+    {
+      "id": "product-2",
+      "description": "A crisp white linen blouse hanging on a wooden hanger.",
+      "imageUrl": "https://images.unsplash.com/photo-1618248945468-e07f3e70cdf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3aGl0ZSUyMGJsb3VzZXxlbnwwfHx8fDE3NTg4ODE2MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white blouse"
+    },
+    {
+      "id": "product-3",
+      "description": "A stylish leather handbag with gold accents.",
+      "imageUrl": "https://images.unsplash.com/photo-1575296237390-cc262fe81f4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZWF0aGVyJTIwaGFuZGJhZ3xlbnwwfHx8fDE3NTg4MzExMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather handbag"
+    },
+    {
+      "id": "product-4",
+      "description": "Elegant high-heeled shoes in a neutral beige tone.",
+      "imageUrl": "https://images.unsplash.com/photo-1747852631270-05e03af4711b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVlbGVkJTIwc2hvZXN8ZW58MHx8fHwxNzU4ODgxNjIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heeled shoes"
+    },
+    {
+      "id": "product-5",
+      "description": "Woman wearing a sophisticated navy blue midi dress.",
+      "imageUrl": "https://images.unsplash.com/photo-1495385794356-15371f348c31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21hbiUyMGRyZXNzfGVufDB8fHx8MTc1ODgzMjE1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman dress"
+    },
+    {
+      "id": "product-6",
+      "description": "A soft cashmere sweater in a light grey color.",
+      "imageUrl": "https://images.unsplash.com/photo-1667586680656-6b8e381cddb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYXNobWVyZSUyMHN3ZWF0ZXJ8ZW58MHx8fHwxNzU4ODIzNTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cashmere sweater"
+    },
+    {
+      "id": "product-7",
+      "description": "A pair of delicate gold earrings with a minimalist design.",
+      "imageUrl": "https://images.unsplash.com/photo-1651328906381-5f891e5a4f04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxnb2xkJTIwZWFycmluZ3N8ZW58MHx8fHwxNzU4ODQ4ODkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold earrings"
+    },
+    {
+      "id": "product-8",
+      "description": "Classic black ankle boots made of supple leather.",
+      "imageUrl": "https://images.unsplash.com/photo-1638018756542-3faa8f8618f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YW5rbGUlMjBib290c3xlbnwwfHx8fDE3NTg3OTYyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ankle boots"
+    },
+    {
+      "id": "product-9",
+      "description": "Woman in a chic emerald green satin slip dress.",
+      "imageUrl": "https://images.unsplash.com/photo-1723813196516-fc9dff5f8c0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzYXRpbiUyMGRyZXNzfGVufDB8fHx8MTc1ODg0ODg5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "satin dress"
+    },
+    {
+      "id": "product-10",
+      "description": "A silk floral pattern blouse with ruffled cuffs.",
+      "imageUrl": "https://images.unsplash.com/photo-1551883647-470f3460b4f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaWxrJTIwYmxvdXNlfGVufDB8fHx8MTc1ODgxMTI5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk blouse"
+    },
+    {
+      "id": "product-11",
+      "description": "A woven straw tote bag perfect for summer outings.",
+      "imageUrl": "https://images.unsplash.com/photo-1751980673604-21e32863d5ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdHJhdyUyMGJhZ3xlbnwwfHx8fDE3NTg4NDc3OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "straw bag"
+    },
+    {
+      "id": "product-12",
+      "description": "Comfortable and stylish white leather sneakers.",
+      "imageUrl": "https://images.unsplash.com/photo-1544441892-794166f1e3be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMHNuZWFrZXJzfGVufDB8fHx8MTc1ODgxNjU4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white sneakers"
+    }
+  ]
 }
